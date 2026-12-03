@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<style>
+#container {
+  width: 400px;
+  height: 400px;
+  position: relative;
+  background: lavender;
+}
+#animate {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  background-color: #ffc0cb;
+}
+</style>
+<body>
+
+<p>
+  <button onclick="myMove()">Start</button>
+  <button onclick="pause()">Pause</button>
+  <button onclick="reset()">Reset</button>
+
+  <label for="colorPicker">Choose a color:</label>
+  <input type="color" value="#ffc0cb" 
+       oninput="elem.style.backgroundColor = this.value">
+</p>
+
+<div id ="container">
+  <div id ="animate"></div>
+</div>
+
+<script>
+  let id = null;
+  const elem = document.getElementById("animate");
+
+  let x = 0;
+  let y = 0;
+  let xSpeed = 5;
+  let ySpeed = 2;
+
+  function myMove() {
+    if (id === null) {
+      id = requestAnimationFrame(frame);
+    }
+  }
+
+  function frame() {
+    x += xSpeed;
+    y += ySpeed;
+
+    if (x == 350 || x == 0) {
+      xSpeed = -xSpeed;
+    }
+
+    if (y == 350 || y == 0) {
+      ySpeed = -ySpeed;
+    }
+
+    elem.style.left = x + "px";
+    elem.style.top = y + "px";
+
+    id = requestAnimationFrame(frame);
+  }
+
+  function pause() {
+    cancelAnimationFrame(id);
+    id = null;
+  }
+
+  function reset() {
+    pause();
+    x = 0;
+    y = 0;
+    xSpeed = 5;
+    ySpeed = 2;
+    elem.style.left = "0px";
+    elem.style.top = "0px";
+  }
+</script>
+
+</body>
+</html>
