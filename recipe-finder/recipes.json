@@ -1,0 +1,351 @@
+[
+  {
+    "id": 1,
+    "name": "Chilli Cottage Cheese Toast",
+    "category": "Breakfast",
+    "image": "images/chillitoast.jpg",
+    "time": "15 minutes",
+    "servings": 2,
+    "ingredients": [
+      "2 slices sourdough bread",
+      "1 tsp olive oil",
+      "1/2 cup cottage cheese",
+      "1 cup sliced cucumber, tomatoes, radishes and green onions",
+      "1 tbsp chilli crisp",
+      "1/4 tsp black pepper",
+      "Pinch of sea salt"
+    ],
+    "instructions": [
+      "Slice the vegetables into thin pieces.",
+      "Brush the bread with olive oil and toast both sides in a skillet.",
+      "Spread cottage cheese over the toasted bread.",
+      "Arrange the vegetables on top and season with salt and pepper.",
+      "Finish with chilli crisp and chopped green onions."
+    ],
+    "source": "https://abraskitchen.com/chili-crisp-cottage-cheese-toast/"
+  },
+  {
+    "id": 2,
+    "name": "Brownie Batter Cake",
+    "category": "Dessert",
+    "image": "images/browniecake.jpg",
+    "time": "35 minutes",
+    "servings": 8,
+    "ingredients": [
+      "50 g salted butter",
+      "50 g dark chocolate",
+      "120 ml water",
+      "125 g sugar",
+      "100 g all-purpose flour",
+      "25 g cocoa powder",
+      "1/4 tsp baking powder",
+      "1/4 tsp baking soda",
+      "1/4 cup chopped walnuts",
+      "Vanilla extract"
+    ],
+    "instructions": [
+      "Warm the butter and sugar in a saucepan.",
+      "Add chocolate and half the water, stirring until melted.",
+      "Remove from heat, add the remaining water and let cool.",
+      "Preheat the oven to 180°C (356°F).",
+      "Sift the flour, cocoa powder, baking powder and baking soda.",
+      "Combine the wet and dry ingredients with vanilla and walnuts.",
+      "Transfer to a greased baking pan.",
+      "Bake for 15-20 minutes and check the center with a toothpick.",
+      "Allow to cool before serving."
+    ],
+    "source": "https://zeelskitchen.com/recipe/dark-chocolate-eggless-brownie/"
+  },
+  {
+    "id": 3,
+    "name": "Spicy Vodka Pasta",
+    "category": "Dinner",
+    "image": "images/vodkapasta.jpg",
+    "time": "20 minutes",
+    "servings": 2,
+    "ingredients": [
+      "250 g pasta",
+      "2 tbsp garlic-infused olive oil",
+      "1/4 cup tomato paste",
+      "1/3 cup reduced-fat cream",
+      "1/4 cup vodka",
+      "1 tsp chilli flakes",
+      "1 tsp butter",
+      "1/4 cup vegetarian Parmesan",
+      "Fresh basil",
+      "1/2 cup chopped green onion tops"
+    ],
+    "instructions": [
+      "Boil the pasta in salted water until al dente.",
+      "Warm the oil in a pan and fry the tomato paste briefly.",
+      "Pour in the cream and vodka and simmer for 2 minutes.",
+      "Mix in the chilli flakes and butter.",
+      "Add a little water if needed and stir in the cheese.",
+      "Toss the pasta with the sauce.",
+      "Garnish with basil and green onions."
+    ],
+    "source": "https://www.monashfodmap.com/recipe/spicy-vodka-pasta/"
+  },
+  {
+    "id": 4,
+    "name": "Blueberry Pancakes",
+    "category": "Breakfast",
+    "image": "images/pancake.jpg",
+    "time": "15 minutes",
+    "servings": 4,
+    "ingredients": [
+      "1 1/4 cups all-purpose flour",
+      "1 tbsp baking powder",
+      "1 tbsp sugar",
+      "1/4 tsp salt",
+      "1 cup low-fat milk",
+      "2 tbsp vegetable oil",
+      "2 tbsp water",
+      "1 tsp vanilla extract (optional)",
+      "Fresh or frozen blueberries"
+    ],
+    "instructions": [
+      "Combine the flour, baking powder, sugar and salt.",
+      "In another bowl, combine milk, oil, water and vanilla.",
+      "Stir the liquid mixture into the dry ingredients without overmixing.",
+      "Heat a lightly oiled skillet over medium-high heat.",
+      "Pour 1/4 cup of batter for each pancake and scatter blueberries on top.",
+      "Flip once bubbles form and the edges look dry.",
+      "Cook the other side until browned."
+    ],
+    "source": "https://medlineplus.gov/recipes/favorite-pancakes-without-eggs/"
+  },
+  {
+    "id": 5,
+    "name": "Avocado Toast",
+    "category": "Breakfast",
+    "image": "images/avotoast.jpg",
+    "time": "5 minutes",
+    "servings": 1,
+    "ingredients": ["1 slice of bread", "1/2 ripe avocado", "Pinch of salt"],
+    "instructions": [
+      "Toast the bread until crisp.",
+      "Scoop the avocado into a bowl and mash it with salt.",
+      "Spread the avocado mixture over the bread.",
+      "Add any desired toppings and enjoy."
+    ],
+    "source": "https://cookieandkate.com/avocado-toast-recipe/"
+  },
+  {
+    "id": 6,
+    "name": "Pesto Pasta Salad",
+    "category": "Lunch",
+    "image": "images/pestosalad.jpg",
+    "time": "30 minutes",
+    "servings": 8,
+    "ingredients": [
+      "1 lb fusilli pasta",
+      "3 tbsp olive oil",
+      "1 cup vegetarian pesto",
+      "2 tbsp lemon juice",
+      "1 1/2 cups thawed frozen peas",
+      "3/4 cup eggless mayonnaise",
+      "1/3 cup vegetarian Parmesan",
+      "1/3 cup toasted pine nuts",
+      "8 oz vegetarian mozzarella pearls",
+      "1/2 tsp salt",
+      "1/2 tsp black pepper",
+      "2 tbsp chopped basil"
+    ],
+    "instructions": [
+      "Boil the pasta until tender, drain and coat with olive oil.",
+      "Let the pasta cool to room temperature.",
+      "Blend pesto, lemon juice and half a cup of peas.",
+      "Blend in the mayonnaise to create a creamy dressing.",
+      "Combine the pasta with the dressing, cheeses, peas and pine nuts.",
+      "Season with salt and pepper.",
+      "Finish with basil and serve at room temperature."
+    ],
+    "source": "https://www.onceuponachef.com/recipes/pesto-pasta-salad.html"
+  },
+  {
+    "id": 7,
+    "name": "Crispy Paneer Wrap",
+    "category": "Lunch",
+    "image": "images/paneerwrao.jpg",
+    "time": "40 minutes",
+    "servings": 2,
+    "ingredients": [
+      "100 g paneer",
+      "2 tbsp tikka paste",
+      "1/4 cup plain yogurt",
+      "1 tbsp mint sauce",
+      "1 tbsp olive oil",
+      "2 whole wheat tortilla wraps",
+      "2 tbsp mango chutney",
+      "1 small lettuce",
+      "1 portion cucumber and radish salad"
+    ],
+    "instructions": [
+      "Cut the paneer into cubes and coat with tikka paste.",
+      "Cover and marinate for 30 minutes.",
+      "Pan-fry the paneer in olive oil for about 5 minutes, turning until crisp.",
+      "Combine the yogurt and mint sauce.",
+      "Spread mango chutney over the tortillas.",
+      "Fill with lettuce, cucumber salad and paneer.",
+      "Drizzle with mint yogurt and roll up the wraps."
+    ],
+    "source": "https://hungryhealthyhappy.com/spiced-paneer-wraps/comment-page-1/"
+  },
+  {
+    "id": 8,
+    "name": "Caprese Sandwich",
+    "category": "Lunch",
+    "image": "images/caprese.jpg",
+    "time": "15 minutes",
+    "servings": 4,
+    "ingredients": [
+      "4 squares of focaccia bread",
+      "Handful of arugula",
+      "8 oz vegetarian fresh mozzarella",
+      "2 large tomatoes",
+      "Fresh basil leaves",
+      "Olive oil",
+      "Sea salt and black pepper",
+      "1/3 cup roasted cherry tomatoes (optional)",
+      "Pickled red onions (optional)"
+    ],
+    "instructions": [
+      "Cut each piece of focaccia horizontally.",
+      "Slice the mozzarella and tomatoes.",
+      "Fill the bread with arugula, mozzarella and tomatoes.",
+      "Add roasted tomatoes and pickled onions if desired.",
+      "Finish with basil, olive oil, salt and pepper.",
+      "Close the sandwiches and serve."
+    ],
+    "source": "https://www.loveandlemons.com/caprese-sandwich/"
+  },
+  {
+    "id": 9,
+    "name": "Creamy Mushroom Pasta",
+    "category": "Dinner",
+    "image": "images/mushroompasta.jpg",
+    "time": "30 minutes",
+    "servings": 4,
+    "ingredients": [
+      "4 cloves garlic",
+      "8 oz baby bella mushrooms",
+      "2 tbsp butter",
+      "1/8 tsp salt",
+      "1/8 tsp black pepper",
+      "8 oz fettuccine",
+      "2 1/2 cups vegetable broth",
+      "1/3 cup heavy cream",
+      "1/4 cup vegetarian Parmesan"
+    ],
+    "instructions": [
+      "Chop the garlic and slice the mushrooms.",
+      "Melt butter in a deep skillet and briefly cook the garlic.",
+      "Add mushrooms, salt and pepper and cook until browned.",
+      "Pour in the vegetable broth and add the uncooked pasta.",
+      "Cover the skillet and bring the broth to a boil.",
+      "Reduce the heat and simmer for about 10 minutes, stirring occasionally.",
+      "Once the pasta is tender, stir in the cream.",
+      "Remove from heat and mix in the cheese."
+    ],
+    "source": "https://www.budgetbytes.com/one-pot-creamy-mushroom-pasta/"
+  },
+  {
+    "id": 10,
+    "name": "Vegetable Fried Rice",
+    "category": "Dinner",
+    "image": "images/friedrice.jpg",
+    "time": "25 minutes",
+    "servings": 6,
+    "ingredients": [
+      "1 1/2 tbsp vegetable oil",
+      "1 medium onion",
+      "2 tsp minced garlic",
+      "1 tsp grated ginger",
+      "8 oz shredded cabbage",
+      "1-2 tbsp water",
+      "16 oz thawed mixed vegetables",
+      "4-5 green onions",
+      "4-5 cups cooked rice",
+      "1 tsp sesame oil",
+      "3 tbsp soy sauce"
+    ],
+    "instructions": [
+      "Heat vegetable oil in a wok over medium-high heat.",
+      "Fry the sliced onion, garlic and ginger for 3 minutes.",
+      "Add cabbage and water, cover and cook for about 5 minutes.",
+      "Mix in the vegetables and chopped green onions.",
+      "Cook for another 3 minutes.",
+      "Add the cooked rice, sesame oil and soy sauce.",
+      "Stir-fry until the rice is steaming hot throughout and serve."
+    ],
+    "source": "https://www.vegetariantimes.com/recipes/vegetable-fried-rice-recipe-vegan/"
+  },
+  {
+    "id": 11,
+    "name": "Chocolate Chip Cookies",
+    "category": "Dessert",
+    "image": "images/cookies.jpg",
+    "time": "2 hours 20 minutes",
+    "servings": 14,
+    "ingredients": [
+      "200 g all-purpose flour",
+      "1 tsp cornstarch",
+      "5/8 tsp baking soda",
+      "1/2 tsp salt",
+      "113 g unsalted butter",
+      "110 g dark brown sugar",
+      "65 g granulated sugar",
+      "60 ml plain full-fat yogurt",
+      "1 1/2 tsp vanilla extract",
+      "142 g chopped dark chocolate",
+      "Flaky sea salt (optional)"
+    ],
+    "instructions": [
+      "Gently melt the butter and allow it to cool.",
+      "Whisk the butter with both sugars and vanilla.",
+      "Add the yogurt and whisk until creamy.",
+      "In a separate bowl, combine flour, cornstarch, baking soda and salt.",
+      "Fold the dry ingredients into the wet mixture.",
+      "Mix in the chopped chocolate.",
+      "Cover and refrigerate the dough for 2 hours.",
+      "Shape into balls and place on a lined baking sheet.",
+      "Bake according to the oven temperature in the original recipe for 9-11 minutes.",
+      "Let the cookies cool before serving."
+    ],
+    "source": "https://scientificallysweet.com/eggless-chocolate-chip-cookies/"
+  },
+  {
+    "id": 12,
+    "name": "Strawberry Cheesecake",
+    "category": "Dessert",
+    "image": "images/cheesecake.jpg",
+    "time": "Overnight",
+    "servings": 8,
+    "ingredients": [
+      "175 g crushed digestive biscuits",
+      "85 g melted unsalted butter",
+      "400 ml cold heavy cream",
+      "400 g full-fat cream cheese",
+      "450 g white chocolate",
+      "4 tbsp powdered sugar",
+      "1/2 tsp salt",
+      "1 tsp vanilla extract",
+      "100 ml whipped cream for decorating",
+      "1-1 1/4 cups strawberry compote",
+      "12-14 fresh strawberries"
+    ],
+    "instructions": [
+      "Combine crushed biscuits with melted butter.",
+      "Press the mixture into a 7-inch springform pan and refrigerate.",
+      "Melt the white chocolate gently and let it cool.",
+      "Beat cream cheese with sugar, salt and melted chocolate.",
+      "Gradually add cold heavy cream and whip until thick and fluffy.",
+      "Spread the filling evenly over the biscuit crust.",
+      "Cover and refrigerate overnight.",
+      "Top with strawberry compote, fresh strawberries and whipped cream.",
+      "Chill again before removing from the pan and serving."
+    ],
+    "source": "https://www.youtube.com/watch?v=SEaQT5LijAk"
+  }
+]
