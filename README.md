@@ -1,6 +1,6 @@
 Recipe Finder
 
-Project Description
+Project Description:
 Recipe Finder is an interactive website that allows users to discover, browse, and save vegetarian recipes. The goal of this project is to make finding meal ideas easier for college students, people who are beginners at cooking, and individuals looking for vegetarian recipes.
 
 Features
@@ -13,7 +13,7 @@ Features
 - Responsive layouts for desktop, tablet, and mobile devices.
 - Accessible navigation and helpful error messages.
 
-Technologies Used
+Technologies Used /n
 HTML – Website structure
 CSS – Styling and responsive design
 JavaScript – Website functionality and interactivity
