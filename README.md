@@ -13,13 +13,13 @@ Features
 - Responsive layouts for desktop, tablet, and mobile devices.
 - Accessible navigation and helpful error messages.
 
-Technologies Used /n
-HTML – Website structure
-CSS – Styling and responsive design
-JavaScript – Website functionality and interactivity
-JSON – Recipe data storage
-Fetch API – Loading recipe data
-localStorage – Saving favorite recipes
+Technologies Used 
+- HTML – Website structure
+- CSS – Styling and responsive design
+- JavaScript – Website functionality and interactivity
+- JSON – Recipe data storage
+- Fetch API – Loading recipe data
+- localStorage – Saving favorite recipes
 
 How to Run the Project
 1. Download or clone the GitHub repository.\
